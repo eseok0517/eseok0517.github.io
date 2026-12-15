@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07 12:58",
+ "generated_utc": "2026-12-15 09:26",
  "synthetic": false,
  "refresh_mode": "fresh FRED download",
  "sample": {
@@ -17,35 +17,35 @@
  "series": {
   "SP500": {
    "description": "S&P 500 index",
-   "first": "2016-12-05",
-   "last": "2026-12-03",
-   "observations": 2513
+   "first": "2016-12-12",
+   "last": "2026-12-11",
+   "observations": 2514
   },
   "T10Y2Y": {
    "description": "10Y minus 2Y Treasury spread (pct. points)",
    "first": "2000-01-03",
-   "last": "2026-12-04",
-   "observations": 6734
+   "last": "2026-12-14",
+   "observations": 6740
   },
   "CPIAUCSL": {
    "description": "Consumer Price Index (all urban consumers)",
    "first": "2000-01-01",
-   "last": "2026-10-01",
-   "observations": 321
+   "last": "2026-11-01",
+   "observations": 322
   },
   "BAMLH0A0HYM2": {
    "description": "High-yield credit spread (pct.)",
-   "first": "2023-12-05",
-   "last": "2026-12-03",
-   "observations": 786
+   "first": "2023-12-15",
+   "last": "2026-12-11",
+   "observations": 784
   }
  },
  "latest": {
-  "month": "2026-09",
-  "sp500": 7651.54,
-  "curve": 0.41,
-  "hy_spread": 3.12,
-  "cpi_yoy": 3.72,
+  "month": "2026-11",
+  "sp500": 7344.73,
+  "curve": 0.19,
+  "hy_spread": 3.6,
+  "cpi_yoy": 3.73,
   "fwd12_return": null,
   "curve_regime": "Normal",
   "inflation_regime": "High",
@@ -1419,10 +1419,10 @@
    "sp500": 7344.73,
    "curve": 0.19,
    "hy_spread": 3.6,
-   "cpi_yoy": null,
+   "cpi_yoy": 3.73,
    "fwd12_return": null,
    "curve_regime": "Normal",
-   "inflation_regime": null,
+   "inflation_regime": "High",
    "credit_regime": "Calm"
   }
  ],
